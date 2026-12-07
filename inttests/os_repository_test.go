@@ -64,7 +64,7 @@ func TestOSRepositoryCreateAndDelete(t *testing.T) {
 	createOSRepository := &types.OSRepository{
 		Name:       "Test-OS-Repository",
 		RepoType:   "ISO",
-		SourcePath: "https://100.65.27.72/artifactory/vxfm-yum-release/pfmp20/RCM/Denver/RCMs/esxi/ESXi-8.0.0-20513097-3.8.0.0_Dell.iso",
+		SourcePath: "https://198.51.100.72/artifactory/vxfm-yum-release/pfmp20/RCM/Denver/RCMs/esxi/ESXi-8.0.0-20513097-3.8.0.0_Dell.iso",
 		ImageType:  "vmware_esxi",
 	}
 	// Create
